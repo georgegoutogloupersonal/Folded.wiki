@@ -1,4 +1,4 @@
-!https://github.com/georgegoutoglou/Images/blob/master/FoldedLogo.jpeg(Logo)!
+!https://github.com/georgegoutoglou/Images/blob/master/FoldedLogo.jpeg!
 **What Is Folded?**
 
 Folded is a 3D game where you fly a paper plane through the city of Melbourne Australia exploring, discovering and relaxing, powered by Unity.
